@@ -17,7 +17,7 @@
 
                     <!-- QR Code Render -->
                     <div class="my-4">
-                        {!! QrCode::size(200)->generate($ticket->ticket_code) !!}
+                        {!! Qrode::size(200)->generate($ticket->ticket_code) !!}
                     </div>
 
                     <div class="row text-start mt-4 border-top pt-3">
